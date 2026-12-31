@@ -18,8 +18,6 @@ My experience spans the entire website lifecycle, from development and deploymen
 
 ## Professional Experience
 
-Former owner and operator of FlightSim.com and TrainSim.com, with responsibility for a seven-server hosting environment, backups, business operations, and established online communities.
-
 I have developed hundreds of custom plugins and business solutions throughout my commercial development career. Proprietary applications and confidential client source code are intentionally kept private.
 
 ## Portfolio & Case Studies
