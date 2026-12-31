@@ -18,7 +18,7 @@ My experience spans the entire website lifecycle, from development and deploymen
 
 ## Professional Experience
 
-I have developed hundreds of custom plugins and business solutions throughout my commercial development career. Proprietary applications and confidential client source code are intentionally kept private.
+Throughout my commercial development career, I have designed and developed custom WordPress plugins, PHP applications, API integrations, and tailored business solutions. Proprietary applications and confidential client source code are intentionally kept private.
 
 ## Portfolio & Case Studies
 
